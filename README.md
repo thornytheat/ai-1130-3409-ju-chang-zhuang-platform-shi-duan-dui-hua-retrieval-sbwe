@@ -10,6 +10,7 @@
 docker compose up -d --build --wait
 docker compose exec -T app python -m stage_clause.cli answer-loadin --summary
 docker compose exec -T app python -m stage_clause.cli answer-loadin --case exception --summary
+docker compose exec -T app python -m stage_clause.cli answer-loadin --case rack --summary
 docker compose exec -T app python -m stage_clause.cli inspect turn_bindings
 docker compose exec -T app pytest -q
 ```

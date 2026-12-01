@@ -25,6 +25,7 @@ def calculate(request: SlotEvidence) -> dict:
                 "topic": topic,
                 "state": state,
                 "gate": first[0] if first else None,
+                "start": first[1] if first else None,
                 "citations": [{"id": d["id"], "quote": d["text"]} for d in docs],
             }
         )

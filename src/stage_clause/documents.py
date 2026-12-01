@@ -2,7 +2,11 @@ from pathlib import Path
 import json
 import os
 
-SCENARIOS = {"regular": "stage_clause.json", "exception": "stage_clause_exception.json"}
+SCENARIOS = {
+    "regular": "stage_clause.json",
+    "exception": "stage_clause_exception.json",
+    "rack": "stage_clause_rack.json",
+}
 LOCAL_CASES = Path(__file__).resolve().parents[2] / "sample_data"
 MAX_DOCUMENT_CHARS = 1_000_000
 

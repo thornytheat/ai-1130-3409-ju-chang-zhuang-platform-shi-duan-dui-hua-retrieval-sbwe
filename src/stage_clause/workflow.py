@@ -16,7 +16,14 @@ STAGES = {
     "production_reply": production_reply,
 }
 CASE_FIELDS = set(
-    ["clause_book", "requested_minute", "required_topics", "role", "turns"]
+    [
+        "clause_book",
+        "fleet_deadline_minute",
+        "requested_minute",
+        "required_topics",
+        "role",
+        "turns",
+    ]
 )
 
 

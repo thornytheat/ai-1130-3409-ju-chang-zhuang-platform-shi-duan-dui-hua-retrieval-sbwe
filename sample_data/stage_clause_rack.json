@@ -1,0 +1,70 @@
+{
+  "turns": [
+    {
+      "venue": "Grand",
+      "production": "opera",
+      "day": 10,
+      "question": "dock"
+    },
+    {
+      "question": "架子"
+    }
+  ],
+  "clause_book": [
+    {
+      "id": "L1",
+      "venue": "Grand",
+      "revision": 2,
+      "from_day": 8,
+      "until_day": 20,
+      "audience": "crew",
+      "topic": "lighting-truss",
+      "text": "Lighting truss loads at East dock after 17:00.",
+      "gate": "East dock",
+      "start": 1020
+    },
+    {
+      "id": "L2",
+      "venue": "Grand",
+      "revision": 2,
+      "from_day": 8,
+      "until_day": 20,
+      "audience": "crew",
+      "topic": "audio-rack",
+      "text": "Audio racks load at East dock after 17:30.",
+      "gate": "East dock",
+      "start": 1050
+    },
+    {
+      "id": "L3",
+      "venue": "Grand",
+      "revision": 1,
+      "from_day": 1,
+      "until_day": 9,
+      "audience": "crew",
+      "topic": "lighting-truss",
+      "text": "Lighting truss used West dock from 15:00 on earlier days.",
+      "gate": "West dock",
+      "start": 900
+    },
+    {
+      "id": "L4",
+      "venue": "Grand",
+      "revision": 3,
+      "from_day": 8,
+      "until_day": 20,
+      "audience": "management",
+      "topic": "audio-rack",
+      "text": "Supervisor door for audio racks from 14:00.",
+      "gate": "Office",
+      "start": 840
+    }
+  ],
+  "role": "crew",
+  "required_topics": [
+    "audio-rack",
+    "lighting-truss"
+  ],
+  "requested_minute": 1035,
+  "fleet_deadline_minute": 1080
+}

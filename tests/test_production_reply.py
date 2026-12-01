@@ -25,6 +25,7 @@ DOCUMENT = {
         }
     ],
     "requested_minute": 1035,
+    "fleet_deadline_minute": None,
 }
 
 

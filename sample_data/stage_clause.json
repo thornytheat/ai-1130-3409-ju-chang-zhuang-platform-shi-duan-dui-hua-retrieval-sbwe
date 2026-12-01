@@ -52,5 +52,6 @@
   "required_topics": [
     "loadin"
   ],
-  "requested_minute": 1035
+  "requested_minute": 1035,
+  "fleet_deadline_minute": null
 }
