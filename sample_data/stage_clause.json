@@ -1,0 +1,56 @@
+{
+  "turns": [
+    {
+      "venue": "Grand",
+      "production": "opera",
+      "day": 10,
+      "question": "dock"
+    },
+    {
+      "question": "loadin"
+    }
+  ],
+  "clause_book": [
+    {
+      "id": "G9",
+      "venue": "Grand",
+      "revision": 2,
+      "from_day": 8,
+      "until_day": 20,
+      "audience": "crew",
+      "topic": "loadin",
+      "text": "Crew loading uses East dock after 17:00.",
+      "gate": "East dock",
+      "start": 1020
+    },
+    {
+      "id": "G7",
+      "venue": "Grand",
+      "revision": 1,
+      "from_day": 1,
+      "until_day": 9,
+      "audience": "crew",
+      "topic": "loadin",
+      "text": "Use West dock from 15:00.",
+      "gate": "West dock",
+      "start": 900
+    },
+    {
+      "id": "G8",
+      "venue": "Grand",
+      "revision": 3,
+      "from_day": 8,
+      "until_day": 20,
+      "audience": "management",
+      "topic": "loadin",
+      "text": "Supervisor door from 14:00.",
+      "gate": "Office",
+      "start": 840
+    }
+  ],
+  "role": "crew",
+  "required_topics": [
+    "loadin"
+  ],
+  "requested_minute": 1035
+}
